@@ -6,3 +6,4 @@
 
 A new Flutter project.
 >>>>>>> 08d2358 (firts commit)
+# GetX
